@@ -1,0 +1,19 @@
+# RL
+stable-baselines3==2.4.1
+gymnasium==1.0.0
+shimmy>=2.0.0
+
+# Core
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+scipy==1.11.4
+
+# DL
+torch==2.5.1
+torchvision==0.20.1
+
+# App
+streamlit==1.40.1
+plotly==5.24.1
+matplotlib==3.9.2
